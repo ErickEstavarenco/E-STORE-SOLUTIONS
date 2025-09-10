@@ -1,0 +1,40 @@
+/*Media Queries para responsividade*/
+@media (max-width: 768px){
+    .perfil-header{
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    h1{
+        font-size: 1.6rem;
+    }
+    h2{
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px){
+    .perfil-header{
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .user-details{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .editar-perfil{
+        text-align: center;
+    }
+    
+    .payment-item{
+        display: flex;
+        flex-direction: column;
+    }
+
+}

@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" a href="style.css">
+    <link rel="stylesheet" a href="moveis.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>E-Store Solutions</title>
+</head>
+<body>
+    <header class="navbar">
+    <div class="navbar-container">
+        <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="E-Store Solutions" class="logo-img">   
+    </a>
+
+    <!-- Botão Hamburguer -->
+<button class="hamburger" id="hamburger">
+    <i class="fas fa-bars"></i>
+  </button>
+  
+  <!-- Menu de navegação -->
+  <nav class="nav-menu" id="nav-menu">
+    <ul class="nav-list">
+      <li><a href="index.html" class="nav-link">Início</a></li>
+      <li><a href="moveis.html" class="nav-link">Móveis</a></li>
+      <li><a href="" class="nav-link">Materiais</a></li>
+      <li><a href="computadores.html" class="nav-link">Computadores</a></li>
+      <li><a href="" class="nav-link">Periféricos</a></li>
+    </ul>
+  </nav>
+  
+    
+        <div class="nav-icons">
+            <div class="search-box">
+                <input type="text" placeholder="Pesquisar produtos...">
+                <button class="search-button">
+                     <i class="fas fa-search"></i>
+                </button>
+               </div>
+
+        <a href="#" class="icon-link">
+            <i class="fas fa-user"></i>
+        </a> 
+
+        <div class="cart-container">
+            <a href="#" class="icon-link cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+            <div class="cart-dropdown">
+                <div class="cart-header">
+                    <h3>Carrinho de Compras</h3>
+                </div>
+                <div class="cart-items">
+                    <div class="empty-cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <p>Seu carrinho está vazio</p>
+                    </div>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <strong>Total: R$ 0,00</strong>
+                    </div>
+                    <button class="checkout-btn">Finalizar Compra</button>
+                </div>
+            </div>
+        </div>
+               
+        </div>
+    </div>
+</header>
+
+  <!-- Page Header -->
+  <section class="header">
+    <h1>Móveis para seu Lar e Escritório</h1>
+    <p>Conforto, qualidade e design em cada peça</p>
+</section>
+
+<!-- Products Section -->
+<section class="products">
+    <div class="products-header">
+        <h2>Nossos Móveis</h2>
+        <select>
+            <option>Ordenar por</option>
+            <option>Preço: Menor para Maior</option>
+            <option>Preço: Maior para Menor</option>
+            <option>Mais Recentes</option>
+            <option>Mais Populares</option>
+        </select>
+    </div>
+
+    <div class="grid">
+        <!-- Produto 1 -->
+        <div class="product-card fade-up">
+            <div class="product-img">
+                <img src="images/cadeira.png" alt="Cadeira de Escritório">
+                <div class="badge">Usado</div>
+            </div>
+            <div class="product-info">
+                <h3>Cadeira Ergonômica de Escritório</h3>
+                <p>Cadeira de escritório com o tamanho ajustável.</p>
+                <div class="product-footer">
+                    <span>R$ 399,99</span>
+                    <button class="product-btn add-to-cart-btn" data-id="1" data-name="Cadeira Ergonômica de Escritório" data-price="399.99" img src="images/cadeira.png">Adicionar ao Carrinho</button>                
+                </div>
+            </div>
+        </div>
+
+        <!-- Produto 2 -->
+        <div class="product-card fade-up delay-1">
+            <div class="product-img">
+                <img src="images/mesa.png" alt="Mesa de Escritório">
+                <div class="badge">Usado</div>
+            </div>
+            <div class="product-info">
+                <h3>Mesa de Trabalho</h3>
+                <p>1200x600x740mm em MDF 15mm Cinza.</p>
+                <div class="product-footer">
+                    <span>R$ 500,00</span>
+                    <button class="product-btn add-to-cart-btn" data-id="2" data-name="Mesa de Trabalho" data-price="500.00" data-image="/home/ubuntu/upload/search_images/Vu5YrOx4O5y3.jpg">Adicionar ao Carrinho</button>                
+                </div>
+            </div>
+        </div>
+
+        <!-- Produto 3 -->
+        <div class="product-card fade-up delay-2">
+            <div class="product-img">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=500&q=80" alt="Sofá">
+                <div class="badge">Usado</div>
+            </div>
+            <div class="product-info">
+                <h3>Sofá Retrátil 3 Lugares</h3>
+                <p>Couro sintético, várias cores</p>
+                <div class="product-footer">
+                    <span>R$ 2.499,90</span>
+                    <button class="product-btn add-to-cart-btn" data-id="2" data-name="Computador Dell Completo" data-price="1350.00" data-image="/home/ubuntu/upload/search_images/Vu5YrOx4O5y3.jpg">Adicionar ao Carrinho</button>                
+                </div>
+            </div>
+        </div>
+
+        <!-- Produto 4 -->
+        <div class="product-card fade-up delay-3">
+            <div class="product-img">
+                <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=500&q=80" alt="Estante">
+                <div class="badge">Usado</div>
+            </div>
+            <div class="product-info">
+                <h3>Estante Modular 6 Nichos</h3>
+                <p>Madeira MDF, design moderno</p>
+                <div class="product-footer">
+                    <span>R$ 799,90</span>
+                    <button class="product-btn add-to-cart-btn" data-id="2" data-name="Computador Dell Completo" data-price="1350.00" data-image="/home/ubuntu/upload/search_images/Vu5YrOx4O5y3.jpg">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Produto 5 -->
+        <div class="product-card fade-up delay-4">
+            <div class="product-img">
+                <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=500&q=80" alt="Cama">
+                <div class="badge">Usado</div>
+            </div>
+            <div class="product-info">
+                <h3>Cama Box Casal</h3>
+                <p>Com cabeceira e molas ensacadas</p>
+                <div class="product-footer">
+                    <span>R$ 1.599,90</span>
+                    <button class="product-btn add-to-cart-btn" data-id="2" data-name="Computador Dell Completo" data-price="1350.00" data-image="/home/ubuntu/upload/search_images/Vu5YrOx4O5y3.jpg">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Produto 6 -->
+        <div class="product-card fade-up delay-5">
+            <div class="product-img">
+                <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&w=500&q=80" alt="Armário">
+                <div class="badge">Usado</div>
+            </div>
+            <div class="product-info">
+                <h3>Armário 6 Portas</h3>
+                <p>Espelho e gavetas, 2.2m de altura</p>
+                <div class="product-footer">
+                    <span>R$ 2.199,90</span>
+                    <button class="product-btn add-to-cart-btn" data-id="2" data-name="Computador Dell Completo" data-price="1350.00" data-image="/home/ubuntu/upload/search_images/Vu5YrOx4O5y3.jpg">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Paginação -->
+    <div class="pagination">
+        <a href="moveis.html" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">4</a>
+        <a href="#">Próximo</a>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <h2>Por que escolher nossos móveis?</h2>
+    <div class="features-grid">
+        <div class="feature fade-up">
+            <div class="icon"><i class="fa-solid fa-trophy"></i></div>
+            <h3>Qualidade Premium</h3>
+            <p>Materiais duráveis e acabamento impecável em cada peça.</p>
+        </div>
+        <div class="feature fade-up delay-1">
+            <div class="icon"><i class="fa-solid fa-truck-fast"></i></div>
+            <h3>Entrega Rápida</h3>
+            <p>Entrega em todo o Brasil em até 7 dias úteis.</p>
+        </div>
+        <div class="feature fade-up delay-2">
+            <div class="icon"><i data-feather="shield"></i></div>
+            <h3>Garantia Extendida</h3>
+            <p>Até 3 anos de garantia contra defeitos de fabricação.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-section about">
+            <h3>Sobre Nós</h3>
+            <p>Somos uma loja online dedicada a oferecer produtos de alta qualidade com o melhor atendimento. Nossa missão é trazer inovação e satisfação para nossos clientes.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="footer-section links">
+            <h3>Links Úteis</h3>
+            <ul>
+                <li><a href="#">Política de Privacidade</a></li>
+                <li><a href="#">Termos de Uso</a></li>
+                <li><a href="#">Trocas e Devoluções</a></li>
+                <li><a href="#">Perguntas Frequentes</a></li>
+                <li><a href="#">Entre em Contato</a></li>
+            </ul>
+        </div>
+        <div class="footer-section contact">
+            <h3>Contato</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Rua Exemplo, 123, Bairro, Cidade - UF, CEP 00000-000</p>
+            <p><i class="fas fa-envelope"></i> contato@seuecommerce.com.br</p>
+            <p><i class="fas fa-phone"></i> (XX) XXXX-XXXX</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 E-Store Solutions. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div id="login-container">
+        <!-- ===== Logo da Loja ===== -->
+        <div class="img-container">
+            <div><img src="imagens/logo.png" alt="logo e-store solution"></div>
+        </div>
+        
+        <h1>Login</h1>
+
+        <!-- Formulário principal -->
+        <form class="loginform" action="/E-STORE-SOLUTIONS-main/backend/login.php" method="post">
+            <!-- ===== Usuário ===== -->
+            <label for="email">E-mail:</label>
+            <input type="email" name="email" id="email" placeholder="Digite seu email" required>
+
+            <!-- ===== Senha ===== -->
+            <label for="senha">Senha:</label>
+            <input type="password" name="senha" id="senha" placeholder="Digite sua senha" required>
+
+            <!-- ===== Botão Entrar ===== -->
+            <button type="submit">Entrar</button>
+        </form>
+
+        <p id="mensagem-login" class="mensagem"></p>
+
+        <!-- ===== link para cadastro ===== -->
+        <p class="cadastro-link">Não tem uma conta? 
+            <a href="/site/tela-de-cadastro/cadastro.html">Cadastre-se aqui</a>
+        </p>
+
+        <script src="script.js"></script>
+    </div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f9fafb;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #3b4f79 0%, #5a6fa8 100%);
+    color: #fff;
+    text-align: center;
+    padding: 4rem 1rem;
+}
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.header p {
+    font-size: 1.25rem;
+}
