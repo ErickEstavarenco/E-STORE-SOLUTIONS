@@ -1,0 +1,13 @@
+# Ignorar arquivos sensíveis
+/vendor/
+.env
+*.log
+*.sql
+*.zip
+
+# Ignorar arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar credenciais locais
+backend/db.php

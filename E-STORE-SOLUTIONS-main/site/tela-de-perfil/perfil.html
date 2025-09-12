@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="perfil.css">
+    <link rel="stylesheet" href="media.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <main class="perfil-container">
+        <section class="user-info">
+            <div class="perfil-header">
+                <img src="imagens/foto de perfil vazio.jpg" alt="Foto de perfil" class="foto-perfil">
+                <div class="user-details">
+                    <h1>Nome de usuario</h1>
+                    <p>email@exemplo.com</p>
+                    <button class="editar-perfil">
+                        <i class="material-icons">edit</i>
+                        Editar Perfil
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="order-history">
+            <h2>Últimos Pedidos</h2>
+            <div class="order-list">
+                <div class="order-items">
+                    <div class="order-details">
+                        <h4>Pedido #123456</h4>
+                        <p>Data: 20/08/2025</p>
+                        <span class="order-status delivered">
+                            Entregue
+                        </span>
+                    </div>
+                </div>
+                <div class="order-items">
+                    <div class="order-details">
+                        <h4>Pedido #789012</h4>
+                        <p>Data: 25/08/2025</p>
+                        <span class="order-status processing">Em Processamento</span>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="view-all-link">Ver todos</a>
+
+        </section>
+
+        <section class="shipping-addresses">
+            <h2>Endereços de Entrega</h2>
+            <div class="address-item">
+                <p>Rua Exemplo, 123</p>
+                <p>Centro - Cidade/ Estado - CEP</p>
+            </div>  
+            <button class="add">
+                <i class="material-icons">add_location</i>
+                Adicionar Novo Endereço
+            </button>
+        </section>
+
+        <section class="payment-item">
+            <h2>Formas de Pagamento</h2>
+
+            <div class="payment-item">
+                <p>MasterCard ****</p>
+                <p>Validade: 12/28</p>
+            </div>
+            <button class="add">
+                <i class="material-icons">add_circle_outline</i>
+                Adicionar Nova Forma de Pagamento
+            </button>
+        </section>
+
+        <section class="accont-settings">
+            <h2>Configurações de Conta</h2>
+
+            <ul>
+                <li>
+                    <a href="#">
+                        <i class="material-icons">lock</i>
+                        Alterar Senha
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="material-icons">email</i>
+                        Alterar Email
+                    </a>
+                </li>
+                <li>
+                    <a href="/site/tela-de-login/login.html" id="logout-btn">
+                        <i class="material-icons">exit_to_app</i>
+                        Sair da Conta
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

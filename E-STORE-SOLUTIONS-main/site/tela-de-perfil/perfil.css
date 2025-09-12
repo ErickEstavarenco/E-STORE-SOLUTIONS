@@ -1,0 +1,202 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', Arial, sans-serif;
+    background-color: rgb(51, 119, 197);
+    color: #333;
+    line-height: 1.6;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.perfil-container{
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.445);
+    padding: 20px;
+    width: 100%;
+    max-width: 800px;
+}
+
+/*Títulos e subtítulos*/
+
+h1,h2{
+    color: #1a1a1a;
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+
+h1{
+    font-size: 2.2rem;
+}
+h2{
+    font-size: 1.6rem;
+}
+
+/*Linhas separadoras*/
+
+hr{
+    border: none;
+    height: 1px;
+    background-color: #eee;
+    margin: 30px 0px;
+}
+
+/*Seções da Página*/
+
+section{
+    margin-bottom: 30px;
+}
+
+/*Informações do usuário*/
+
+.user-info{
+    text-align: center;
+}
+
+.perfil-header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.foto-perfil{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+
+.user-details{
+    margin-top: 15px;
+}
+
+.editar-perfil{
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.editar-perfil:hover{
+    background: #0055b3;
+}
+
+/*Itens de lista (pedidos, endereços, etc)*/
+.order-list, .address-item, .payment-item{
+    background: #fafafa;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.payment-item p{
+    margin: 0px 10px;
+}
+
+.address-item{
+    margin: 0px 20px;
+}
+
+.order-item:last-child{
+    margin-bottom: 0px;
+}
+
+/*Botões de status de pedido*/
+
+.order-status{
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.delivered{
+    background-color: #d4edd4;
+    color: #155724;
+}
+.processing{
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+/*Link ver todos*/
+.view-all-link{
+    display: block;
+    margin-top: 15px;
+    text-align: right;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.view-all-link:hover{
+    text-decoration: underline;
+}
+
+/*Botões de Ação*/
+.add{
+    width: 100%;
+    background: #e9e9f2;
+    color: #333;
+    border: 1px dashed #ccc;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    transition: background 0.2s;
+}
+
+.add:hover{
+    background: #dcdce6;
+}
+
+/*Lista de Configuração*/
+.accont-settings ul{
+    list-style: none;
+    padding: 0px;
+}
+
+.accont-settings li{
+    margin-bottom: 10px;
+}
+
+.accont-settings a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #555;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.accont-settings a:hover{
+    background: #f0f0f0;
+    color: #000;
+}

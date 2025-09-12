@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" a href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>E-Store Solutions</title>
+</head>
+<body>
+    <header class="navbar">
+    <div class="navbar-container">
+        <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="E-Store Solutions" class="logo-img">   
+    </a>
+
+    <!-- Botão Hamburguer -->
+<button class="hamburger" id="hamburger">
+    <i class="fas fa-bars"></i>
+  </button>
+  
+  <!-- Menu de navegação -->
+  <nav class="nav-menu" id="nav-menu">
+    <ul class="nav-list">
+      <li><a href="index.html" class="nav-link">Início</a></li>
+      <li><a href="moveis.html" class="nav-link">Móveis</a></li>
+      <li><a href="" class="nav-link">Materiais</a></li>
+      <li><a href="computadores.html" class="nav-link">Computadores</a></li>
+      <li><a href="" class="nav-link">Periféricos</a></li>
+    </ul>
+  </nav>
+  
+    
+        <div class="nav-icons">
+            <div class="search-box">
+                <input type="text" placeholder="Pesquisar produtos...">
+                <button class="search-button">
+                     <i class="fas fa-search"></i>
+                </button>
+               </div>
+
+        <a href="#" class="icon-link">
+            <i class="fas fa-user"></i>
+        </a> 
+
+        <div class="cart-container">
+            <a href="#" class="icon-link cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+            <div class="cart-dropdown">
+                <div class="cart-header">
+                    <h3>Carrinho de Compras</h3>
+                </div>
+                <div class="cart-items">
+                    <div class="empty-cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <p>Seu carrinho está vazio</p>
+                    </div>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <strong>Total: R$ 0,00</strong>
+                    </div>
+                    <button class="checkout-btn">Finalizar Compra</button>
+                </div>
+            </div>
+        </div>
+               
+        </div>
+    </div>
+</header>
+
+    <!-- Banner Promocional -->
+    <section class="banner-section">
+        <div class="banner-container">
+            <div class="banner-content">
+                <div class="banner-text">
+                    <h1>Produtos Usados com Qualidade</h1>
+                    <p>Encontre móveis, computadores e materiais de escritório seminovos com até 70% de desconto</p>
+                    <div class="banner-features">
+                        <span class="feature"><i class="fas fa-shipping-fast"></i> Entrega Rápida</span>
+                        <span class="feature"><i class="fas fa-shield-alt"></i> Garantia</span>
+                        <span class="feature"><i class="fas fa-tags"></i> Melhores Preços</span>
+                    </div>
+                </div>
+                <div class="banner-image">
+                    <img src="images/banner.png" alt="Produtos Usados">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+    <h2 class="section-title">Nossas Categorias</h2>
+    <section class="categories">
+    <div class="card">
+        <div class="icon-wrapper purple">
+            <i class="fas fa-couch"></i>
+        </div>
+        <h3>Móveis</h3>
+        <p>Sofás, mesas, cadeiras e mais</p>
+    </div>
+
+    <div class="card">
+        <div class="icon-wrapper blue">
+            <i class="fas fa-tools"></i>
+        </div>
+        <h3>Materiais</h3>
+        <p>Tudo para construção e reforma</p>
+    </div>
+
+    <div class="card">
+        <div class="icon-wrapper green">
+            <i class="fas fa-desktop"></i>
+        </div>
+        <h3>Computadores</h3>
+        <p>Desktops, notebooks e acessórios</p>
+    </div>
+
+    <div class="card">
+        <div class="icon-wrapper yellow">
+            <i class="fas fa-mouse-pointer"></i>
+        </div>
+        <h3>Periféricos</h3>
+        <p>Teclados, mouses e muito mais</p>
+    </div>
+    <br>
+    <br>
+    <br> 
+    </section>
+
+    <!-- Seção de Produtos Usados -->
+    <section class="products-section">
+            <h2 class="section-title">Produtos em Destaque</h2>  
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="/home/ubuntu/upload/search_images/Ntf6Jcz0EGH7.jpg" alt="Sofá 3 Lugares">
+                    <span class="product-badge">Usado</span>
+                </div>
+                <div class="product-info">
+                    <h3>Sofá 3 Lugares</h3>
+                    <p class="product-description">Sofá em couro sintético, estado de conservação muito bom</p>
+                    <div class="product-price">
+                        <span class="old-price">R$ 1.200,00</span>
+                        <span class="current-price">R$ 650,00</span>
+                    </div>
+                    <button class="product-btn add-to-cart-btn" data-id="1" data-name="Sofá 3 Lugares" data-price="650.00" data-image="/home/ubuntu/upload/search_images/Ntf6Jcz0EGH7.jpg">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/computadordell.jpg" alt="Computador Dell">
+                    <span class="product-badge">Usado</span>
+                </div>
+                <div class="product-info">
+                    <h3>Computador Dell Completo</h3>
+                    <p class="product-description">Desktop Dell com monitor, teclado e mouse inclusos</p>
+                    <div class="product-price">
+                        <span class="old-price">R$ 2.500,00</span>
+                        <span class="current-price">R$ 1.350,00</span>
+                    </div>
+                    <button class="product-btn add-to-cart-btn" data-id="2" data-name="Computador Dell Completo" data-price="1350.00" data-image="/home/ubuntu/upload/search_images/Vu5YrOx4O5y3.jpg">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="/home/ubuntu/upload/search_images/aXE2rut6aQrQ.jpg" alt="Mesa de Escritório">
+                    <span class="product-badge">Usado</span>
+                </div>
+                <div class="product-info">
+                    <h3>Mesa de Escritório em U</h3>
+                    <p class="product-description">Mesa executiva formato U, ideal para escritórios</p>
+                    <div class="product-price">
+                        <span class="old-price">R$ 800,00</span>
+                        <span class="current-price">R$ 420,00</span>
+                    </div>
+                    <button class="product-btn add-to-cart-btn" data-id="2" data-name="Computador Dell Completo" data-price="1350.00" data-image="/home/ubuntu/upload/search_images/Vu5YrOx4O5y3.jpg">Adicionar ao Carrinho</button>                
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="/home/ubuntu/upload/search_images/57XKfiftlbFH.jpg" alt="Notebook Lenovo">
+                    <span class="product-badge">Usado</span>
+                </div>
+                <div class="product-info">
+                    <h3>Notebook Lenovo</h3>
+                    <p class="product-description">Notebook seminovo, ideal para trabalho e estudos</p>
+                    <div class="product-price">
+                        <span class="old-price">R$ 1.800,00</span>
+                        <span class="current-price">R$ 980,00</span>
+                    </div>
+                    <button class="product-btn add-to-cart-btn" data-id="2" data-name="Computador Dell Completo" data-price="1350.00" data-image="/home/ubuntu/upload/search_images/Vu5YrOx4O5y3.jpg">Adicionar ao Carrinho</button>                
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="/home/ubuntu/upload/search_images/q20CoU4mVWjS.jpg" alt="Conjunto de Móveis">
+                    <span class="product-badge">Usado</span>
+                </div>
+                <div class="product-info">
+                    <h3>Conjunto de Móveis</h3>
+                    <p class="product-description">Mesa de jantar com 6 cadeiras, madeira maciça</p>
+                    <div class="product-price">
+                        <span class="old-price">R$ 1.500,00</span>
+                        <span class="current-price">R$ 750,00</span>
+                    </div>
+                    <button class="product-btn add-to-cart-btn" data-id="2" data-name="Computador Dell Completo" data-price="1350.00" data-image="/home/ubuntu/upload/search_images/Vu5YrOx4O5y3.jpg">Adicionar ao Carrinho</button>                
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="/home/ubuntu/upload/search_images/vMokV3CCD7uA.jpg" alt="Mesa de Escritório">
+                    <span class="product-badge">Usado</span>
+                </div>
+                <div class="product-info">
+                    <h3>Mesa de Escritório Simples</h3>
+                    <p class="product-description">Mesa de escritório com gavetas, perfeita para home office</p>
+                    <div class="product-price">
+                        <span class="old-price">R$ 450,00</span>
+                        <span class="current-price">R$ 280,00</span>
+                    </div>
+                    <button class="product-btn add-to-cart-btn" data-id="6" data-name="Mesa de Escritório Simples" data-price="280.00" data-image="/home/ubuntu/upload/search_images/vMokV3CCD7uA.jpg">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+  <!-- Page Header -->
+  <section class="header-index">
+    <h1>As melhores ofertas você encontra aqui</h1>
+    <p>Produtos usados, porém em ótimo estado, com até 50% de desconto.</p>
+</section>
+
+<section class="testimonial-section">
+    <h2>O que nossos clientes dizem</h2>
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+            <div class="card-header">
+                <img src="placeholder-user1.jpg" alt="Ana Silva" class="user-avatar">
+                <div class="user-info">
+                    <h3>Ana Silva</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>Produto chegou antes do prazo e em perfeito estado. Recomendo muito a ShopPrime!</p>
+            </div>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="card-header">
+                <img src="placeholder-user2.jpg" alt="Carlos Oliveira" class="user-avatar">
+                <div class="user-info">
+                    <h3>Carlos Oliveira</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>Excelente atendimento e produtos de qualidade. Já comprei várias vezes e sempre fico satisfeito.</p>
+            </div>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="card-header">
+                <img src="placeholder-user3.jpg" alt="Mariana Costa" class="user-avatar">
+                <div class="user-info">
+                    <h3>Mariana Costa</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>Adorei a experiência de compra! Site fácil de usar e entrega super rápida. Com certeza voltarei a comprar.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-section about">
+            <h3>Sobre Nós</h3>
+            <p>Somos uma loja online dedicada a oferecer produtos de alta qualidade com o melhor atendimento. Nossa missão é trazer inovação e satisfação para nossos clientes.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="footer-section links">
+            <h3>Links Úteis</h3>
+            <ul>
+                <li><a href="#">Política de Privacidade</a></li>
+                <li><a href="#">Termos de Uso</a></li>
+                <li><a href="#">Trocas e Devoluções</a></li>
+                <li><a href="#">Perguntas Frequentes</a></li>
+                <li><a href="#">Entre em Contato</a></li>
+            </ul>
+        </div>
+        <div class="footer-section contact">
+            <h3>Contato</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Rua Exemplo, 123, Bairro, Cidade - UF, CEP 00000-000</p>
+            <p><i class="fas fa-envelope"></i> contato@seuecommerce.com.br</p>
+            <p><i class="fas fa-phone"></i> (XX) XXXX-XXXX</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 E-Store Solutions. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
